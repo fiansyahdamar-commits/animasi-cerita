@@ -1,6 +1,6 @@
 ---
 name: animasi-cerita-vertikal
-description: Gunakan saat diminta membuat animasi cerita kartun vertikal (9:16) bergaya video referensi referensi.mp4 di folder skill ini: karakter kepala bulat beroutline tebal, suasana desa, cahaya hangat, potongan adegan cepat, dan caption satu kata per kata.
+description: "Gunakan saat diminta membuat animasi cerita kartun vertikal (9:16) bergaya video referensi referensi.mp4 di folder skill ini: karakter kepala bulat beroutline tebal, suasana desa, cahaya hangat, potongan adegan cepat, dan caption satu kata per kata."
 ---
 
 # Skill: Animasi Cerita Vertikal
