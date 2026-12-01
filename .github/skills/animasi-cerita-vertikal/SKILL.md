@@ -57,3 +57,19 @@ export const words = [
   { text: "menyala", start: 12, end: 28 },
   { text: "4 m", start: 60, end: 90, highlight: true },
 ];
+```
+
+## Langkah kerja
+1. Pecah naskah jadi adegan. Tulis tabel: adegan, durasi, visual, kata caption.
+2. Tentukan sumber cahaya tiap adegan (terang siang, lentera, gelap).
+3. Buat komponen karakter dan latar yang bisa dipakai ulang sebelum membuat adegan.
+4. Susun adegan di `Sequence` Remotion sesuai timing.
+5. Pasang caption dari `script.ts`, cek sinkron dengan audio.
+6. Render: `npx remotion render src/index.ts Main out/video.mp4`.
+
+## Jangan
+- Jangan pakai gaya realistis atau foto.
+- Jangan pakai transisi berlebihan (spin, wipe, glitch).
+- Jangan taruh caption lebih dari satu kata sekaligus.
+- Jangan menyalin karakter, logo, atau watermark dari video referensi.
+  Tiru gaya dan ritme, buat karakter dan latar sendiri.
